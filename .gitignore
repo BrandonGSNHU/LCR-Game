@@ -1,32 +1,39 @@
-# User-specific files
-*.rsuser
-*.suo
+# Visual Studio
+.vs/
 *.user
+*.suo
 *.userosscache
 *.sln.docstates
 
 # Build results
-[Dd]ebug/
-[Rr]elease/
+Debug/
+Release/
 x64/
 x86/
-[Aa][Rr][Mm]/
-[Aa][Rr][Mm]64/
-bld/
-[Bb]in/
-[Oo]bj/
+build/
+out/
 
-# Visual Studio files
-.vs/
-
-# NuGet
-*.nupkg
-*.snupkg
-packages/
-*.nuget.props
-*.nuget.targets
-
-# Others
+# C++ intermediates
+*.obj
+*.o
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.ipch
+*.tlog
 *.log
-*.cache
-*.tmp
+
+# Executables
+*.exe
+*.dll
+*.lib
+*.exp
+
+# VS database files
+*.VC.db
+*.VC.VC.opendb
+
+# OS junk
+.DS_Store
+Thumbs.db
